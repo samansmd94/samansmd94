@@ -67,6 +67,7 @@ My background combines software development, cybersecurity, engineering, analyti
 An AI-assisted full-stack Python code evaluation platform featuring automated testing, Docker-based execution, persistent evaluation history, and dashboard analytics.
 
 [![Python Code Evaluator Dashboard](https://raw.githubusercontent.com/samansmd94/python-code-evaluator/v3.0.0/docs/screenshots/01-dashboard.png)](https://github.com/samansmd94/python-code-evaluator)
+*Dashboard showing real evaluation history from development testing, including intentionally incorrect submissions and execution errors.*
 
 #### Key Features
 
