@@ -1,6 +1,6 @@
 # Hi there! 👋
 
-### Python Developer | Backend Development | Cybersecurity
+### Software Engineer | Python Developer | Backend Development | Cybersecurity
 
 ---
 
