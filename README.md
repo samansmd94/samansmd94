@@ -69,6 +69,8 @@ An AI-assisted full-stack Python code evaluation platform featuring automated te
 [![Python Code Evaluator Dashboard](https://raw.githubusercontent.com/samansmd94/python-code-evaluator/v3.0.0/docs/screenshots/01-dashboard.png)](https://github.com/samansmd94/python-code-evaluator)
 *Dashboard showing real evaluation history from development testing, including intentionally incorrect submissions and execution errors.*
 
+[![Read Case Study](https://img.shields.io/badge/Read_Case_Study-007ACC?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/samansmd94/python-code-evaluator/blob/main/docs/CASE_STUDY.md)
+
 #### Key Features
 
 - Interactive Python code editor
